@@ -1,0 +1,68 @@
+# ========================================
+# Terraform
+# ========================================
+
+# Terraform working directories
+**/.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform lock files
+.terraform.lock.hcl
+
+# Terraform plan files
+tfplan
+*.tfplan
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Terraform variable files
+*.tfvars
+*.tfvars.json
+*.tfvars.example
+
+# Terraform override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform CLI configuration
+.terraformrc
+terraform.rc
+
+
+# ========================================
+# Environment variables
+# ========================================
+
+.env
+.env.*
+
+
+# ========================================
+# IDE / Editor
+# ========================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+
+# ========================================
+# Logs / Temporary files
+# ========================================
+
+*.log
+*.tmp
+
+
+.kiro/
+dev-git-backup/
