@@ -2,6 +2,10 @@
 "main.tf", "variables.tf", "outputs.tf" | ForEach-Object { if (-not (Test-Path $_)) { New-Item -ItemType File -Name $_ } }
 ```
 
+```エイリアス内容の確認コマンド
+$PROFILE
+```
+
 ## 概要
 - terraform importを行う具体的な手順について動画で解説します。
 
